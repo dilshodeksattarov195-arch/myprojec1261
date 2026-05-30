@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configfarse",
+        "uuid": 6538285,
+        "checksum": "a7y4mj"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
